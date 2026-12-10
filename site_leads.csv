@@ -1,0 +1,9 @@
+lead_id,county,hexagons,best_score,avg_score,km_to_230kv_sub,fiber_providers,backbone_fiber,flood_map,lat,lon,area_km2
+SL-03,Grant,27,99.6,87.8,0.1,5,True,digital FIRM,47.23914,-119.85944,20.0
+SL-08,Douglas,1,89.5,89.5,5.0,4,True,not available - verify,47.41039,-120.19221,0.7
+SL-01,Chelan,30,89.2,83.7,0.3,4,False,not available - verify,47.48397,-120.3908,22.2
+SL-07,Chelan,2,88.8,88.2,0.5,3,False,not available - verify,47.35621,-120.13847,1.5
+SL-06,Chelan,14,88.5,83.5,0.5,4,False,not available - verify,47.36179,-120.178,10.4
+SL-04,Chelan,3,86.6,86.4,1.4,3,False,not available - verify,47.29435,-120.09977,2.2
+SL-05,Chelan,2,83.3,83.2,2.4,3,False,not available - verify,47.3173,-120.09336,1.5
+SL-02,Grant,1,81.1,81.1,0.1,2,False,digital FIRM,47.16076,-119.89749,0.7
